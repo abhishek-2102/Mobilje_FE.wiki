@@ -5,7 +5,7 @@ There are basically two modules,
 -Admin    
 -User  
 
-Framework used is spring mvc framework
-I've used bootstrap to design the view and little jquery.
+Framework used is spring framework with mvc architecture
+I've used bootstrap css to style the content of view.
 Database engine used is H2.
 
